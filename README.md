@@ -20,7 +20,7 @@
 3. 露天或戶外空間，不建議使用本系統。
 
 ### 開源圖說使用條款與免責聲明：
-請參閱 License
+請參閱 [License](LICENSE)
 
 ## 探索國產材資源：
 請參閱［[臺灣木材網-資源探索 Collab-Const-Source](https://taiwanwood.forest.gov.tw/zh-tw/)］。
