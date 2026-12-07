@@ -26,8 +26,8 @@
 
 <p align="center">
   <img src="06堆疊樣態情境圖/X1-1.jpg" alt="圖一" width="30%" />
-  <img src="06堆疊樣態情境圖/X1-1.jpg" alt="圖二" width="30%" />
-  <img src="06堆疊樣態情境圖/X1-1.jpg" alt="圖三" width="30%" />
+  <img src="06堆疊樣態情境圖/X1-2.jpg" alt="圖二" width="30%" />
+  <img src="06堆疊樣態情境圖/X1-3.jpg" alt="圖三" width="30%" />
 </p>
 
 
